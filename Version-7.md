@@ -1,0 +1,1 @@
+https://github.com/ragardner/tksheet/wiki/Version-7#example-custom-right-click-and-text-editor-validation
